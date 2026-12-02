@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOFTWARE Development</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.2/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--=================Heading-Section=================-->
+   <section class="top-header-section">
+    <div class="container">
+        <div class="heading">
+            <h4>Agricultural Information Hub</h4>
+        </div>
+
+        <div class="menu">
+            <a href="agricultureHOME.html">Home</a>
+            <a href="farmingguides.html">Farming Guides</a>
+            <a href="cropdetails.html">Crop Details</a>
+            <a href="pestcontrol.html">Pest Controls</a>
+            <a href="agriculturecontact.html">Contact</a>
+        </div>
+    </div>
+</section>
+
+<!--PEST SECTION-->
+<section class="pest-section">
+    <div class="container">
+
+        <h1>Integrated pest management (Pht) strategies</h1>
+    
+    <div class="row g-4">
+
+      <div class="col-md-4">
+     <div class="card">
+  <img src="https://i.pinimg.com/736x/76/3e/b9/763eb91eba26e24cd2d9f3d0a56b707c.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Preventive Measures</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <ul class="list-group" style="width: 18rem;">
+  <li class="list-group-item">An item</li>
+  <li class="list-group-item">A second item</li>
+  <li class="list-group-item">A third item</li>
+</ul>
+    <a href="#" class="btn btn-danger">Go somewhere</a>
+  </div>
+</div>
+</div>
+
+    <div class="col-md-4">
+     <div class="card">
+  <img src="https://i.pinimg.com/1200x/36/04/e4/3604e482affc54c3acb3f5c2fb96c153.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Biological Controls</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <ul class="list-group" style="width: 18rem;">
+  <li class="list-group-item">An item</li>
+  <li class="list-group-item">A second item</li>
+  <li class="list-group-item">A third item</li>
+</ul>
+    <a href="#" class="btn btn-warning">Go somewhere</a>
+  </div>
+</div>
+</div>
+
+
+    <div class="col-md-4">
+     <div class="card">
+  <img src="https://i.pinimg.com/736x/72/c1/0b/72c10b10ec61319530222bf77075a686.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">Organic Remedies</h4>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <ul class="list-group" style="width: 18rem;">
+  <li class="list-group-item">An item</li>
+  <li class="list-group-item">A second item</li>
+  <li class="list-group-item">A third item</li>
+</ul>
+    <a href="#" class="btn btn-success">Go somewhere</a>
+  </div>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- Monitoring and Early Detection -->
+
+<div class="row g-4">
+
+    <div class="col-md-6">
+        <div class="pest-box">
+            <h4>Monitoring & Early Detection</h4>
+
+            <ul>
+                <li>Check plants regularly for signs of pests.</li>
+                <li>Look for damaged leaves and crops.</li>
+                <li>Use insect traps to monitor pest activity.</li>
+            </ul>
+        </div>
+    </div>
+
+
+    <!-- Effective Treatment -->
+
+    <div class="col-md-6">
+        <div class="pest-box">
+            <h4>Effective Treatment of Pest Infestations</h4>
+
+            <ul>
+                <li>Identify the pest before choosing a treatment.</li>
+                <li>Use suitable biological control methods.</li>
+                <li>Follow recommended pest management practices.</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- Footer -->
+<footer class="footer-section">
+    <div class="container">
+
+        <div class="footer-content">
+            <h3>Agricultural Information Hub</h3>
+            <p>
+                Providing useful information about farming, crop production
+                and pest control to support better agriculture.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h5>Quick Links</h5>
+            <a href="#">Home</a>
+            <a href="#">Farming Guides</a>
+            <a href="#">Crop Details</a>
+            <a href="#">Pest Controls</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h5>Contact Us</h5>
+            <p>Email: info@agrihub.com</p>
+            <p>Location: Bangladesh</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Agricultural Information Hub. All Rights Reserved.</p>
+    </div>
+</footer>
