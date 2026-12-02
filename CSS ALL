@@ -1,0 +1,501 @@
+
+/* HEADING-SECTION */
+.top-header-section {
+    background-color: darkgreen;
+    padding: 15px 0;
+}
+
+.top-header-section .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heading h4 {
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* CONTENT-SECTION */
+.content-section {
+    padding: 45px 0;
+}
+
+.content-section .container,
+.services-section .container {
+    width: 85%;
+    margin: auto;
+}
+
+.introduction h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.purpose {
+    margin-top: 50px;
+}
+
+.purpose h2,
+.services h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.content-section p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.services {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.service-box {
+    display: inline-block;
+    width: 28%;
+    padding: 15px;
+    margin: 10px;
+    background-color: #f1f8f2;
+    border-radius: 5px;
+    vertical-align: top;
+}
+
+.service-box h3 {
+    color: green;
+}
+
+
+/* SERVICES-SECTION */
+.services-section {
+    padding: 40px 0;
+}
+
+.services-section h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.services-section .card {
+    height: 100%;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+.services-section .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.services-section .card-body {
+    padding: 20px;
+}
+
+.services-section .card-title {
+    color: #198754;
+    font-size: 22px;
+}
+
+.services-section .card-text {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.services-section .btn {
+    margin-top: 10px;
+}
+
+/*FOOTER*/
+.footer-section {
+    background-color: darkgreen;
+    color: white;
+    padding: 40px 0 0;
+}
+
+.footer-section .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 85%;
+    margin: auto;
+    gap: 30px;
+}
+
+.footer-content,
+.footer-links,
+.footer-contact {
+    width: 33%;
+}
+
+.footer-content h3 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.footer-section h5 {
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-links a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background-color: #003300;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+
+
+
+
+/* FARMING GUIDES NEW PAGE */
+
+.farming-section {
+    padding: 50px 0;
+}
+
+.farming-section h1 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+    color: #222;
+}
+
+.farming-section .card {
+    height: 100%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.farming-section .card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.farming-section .card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.farming-section .card-title {
+    color: darkgreen;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.farming-section .card-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.farming-section .btn {
+    background-color: darkgreen;
+    color: white;
+    border: none;
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.farming-section .btn:hover {
+    background-color: #064d06;
+}
+
+
+
+
+
+/* Farming Guide Categories */
+
+.farming-section {
+    padding: 50px 0;
+}
+
+.farming-section h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.farming-section .card {
+    margin-bottom: 20px;
+}
+
+.farming-section .card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.farming-section .card h5 {
+    color: darkgreen;
+}
+
+.farming-section .btn {
+    background-color: darkgreen;
+    border: none;
+}
+
+
+
+/* Crop Information */
+
+.crop-section {
+    padding: 50px 0;
+}
+
+.crop-section h1 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.crop-section .card {
+    height: 100%;
+}
+
+.crop-section .card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+
+
+/* Crop Details Section */
+
+.crop-details {
+    padding: 40px 0;
+}
+
+.crop-details h1 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.crop-box {
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.crop-box h4 {
+    color: darkgreen;
+    margin-bottom: 10px;
+}
+
+.crop-box p {
+    margin: 0;
+}
+
+
+
+
+/* Crop Information */
+
+.crop-info {
+    padding: 50px 0;
+}
+
+.crop-info h1 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.crop-info .card {
+    margin-bottom: 20px;
+}
+
+.crop-info .card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.crop-info .card-title {
+    color: darkgreen;
+}
+
+.crop-info .card-body p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.crop-info .btn {
+    background-color: darkgreen;
+    border: none;
+}
+
+
+
+.crop-info .card {
+    height: 100%;
+}
+
+.crop-info .card-body:last-child {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.crop-info .card-body:last-child .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+/* Pest Control */
+.pest-section {
+    padding: 50px ;
+}
+
+.pest-section h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Pest Management Section */
+
+.pest-section {
+    padding: 50px 0;
+}
+
+.pest-section h1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.pest-section .card {
+    height: 100%;
+}
+
+.pest-section .card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.pest-section .btn {
+    margin-top: 10px;
+}
+
+
+
+/* Pest Management Boxes */
+
+.pest-box {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 5px;
+    height: 90%;
+    margin-bottom:50px;
+}
+
+.pest-box h4 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.pest-box ul {
+    margin-bottom: 0;
+}
+
+
+
+/* CONTACT SECTION */
+
+.contact-section {
+    padding: 50px 0;
+}
+
+.contact-section h1 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.contact-intro {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 16px;
+}
+
+.contact-form,
+.contact-info {
+    border: 1px solid #ddd;
+    padding: 25px;
+    border-radius: 5px;
+    height: 100%;
+}
+
+.contact-form h3,
+.contact-info h3 {
+    color: darkgreen;
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+.contact-form .form-control {
+    margin-bottom: 10px;
+}
+
+.contact-form .btn {
+    background-color: darkgreen;
+    border: none;
+    margin-top: 15px;
+}
+
+.contact-form .btn:hover {
+    background-color: #064d06;
+}
+
+.contact-info p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.contact-info h4 {
+    color: darkgreen;
+    margin-top: 25px;
+}
+
+.contact-info li {
+    margin-bottom: 10px;
+}
