@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOFTWARE Development</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.2/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--=================Heading-Section=================-->
+   <section class="top-header-section">
+    <div class="container">
+        <div class="heading">
+            <h4>Agricultural Information Hub</h4>
+        </div>
+
+        <div class="menu">
+            <a href="agricultureHOME.html">Home</a>
+            <a href="farmingguides.html">Farming Guides</a>
+            <a href="cropdetails.html">Crop Details</a>
+            <a href="pestcontrol.html">Pest Controls</a>
+            <a href="agriculturecontact.html">Contact</a>
+        </div>
+    </div>
+</section>
+<!-- Crop Information -->
+<section class="crop-section">
+    <div class="container">
+
+        <h1>Crop Information</h1>
+
+        <div class="row g-4">
+            
+ <!-- Rice -->
+<div class="col-md-4">
+    <div class="card h-100">
+        <img src="https://i.pinimg.com/1200x/55/65/8a/55658afe397ab3c50582ad6e745841ed.jpg" class="card-img-top" alt="Farming">
+        <div class="card-body">          
+            <h5 class="card-title">Rice</h5>
+            <p class="card-text">
+                Learn about different rice varieties and the best methods for growing healthy rice crops.
+            </p>
+        </div>
+
+        <ul class="list-group">
+            <li class="list-group-item">Varieties: Basmati, Jasmine, BRRI Dhan</li>
+            <li class="list-group-item">Cultivation Method: Direct seeding and transplanting.</li>
+            <li class="list-group-item">Soil Requirement: Clay and loamy soil.</li>
+            <li class="list-group-item">Harvesting Technique: Harvest when grains become golden yellow.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Cucumber -->
+<div class="col-md-4">
+    <div class="card h-100">
+        <img src="https://i.pinimg.com/736x/b1/ac/3a/b1ac3a87babcd9499637b9cb36247068.jpg" class="card-img-top" alt="Farming">
+        <div class="card-body">
+            <h5 class="card-title">Cucumber</h5>
+            <p class="card-text">
+                Learn about cucumber cultivation and the best conditions for growing healthy cucumbers.
+            </p>
+        </div>
+
+        <ul class="list-group">
+            <li class="list-group-item">Varieties: Green cucumber, Hybrid cucumber</li>
+            <li class="list-group-item">Cultivation Method: Direct seed sowing.</li>
+            <li class="list-group-item">Soil Requirement: Well-drained sandy loam soil.</li>
+            <li class="list-group-item">Harvesting Technique: Harvest when fruits are young and firm.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Lychee -->
+<div class="col-md-4">
+    <div class="card h-100">
+      <img src="https://i.pinimg.com/736x/68/8e/0d/688e0d0fa39d5540f2dee6ce39e69a36.jpg" class="card-img-top" alt="Farming">
+        <div class="card-body">
+            <h5 class="card-title">Lychee</h5>
+            <p class="card-text">
+                Learn about lychee cultivation and how to grow sweet and healthy fruits.
+            </p>
+        </div>
+
+        <ul class="list-group">
+            <li class="list-group-item">Varieties: Bombai, Bedana, China-3</li>
+            <li class="list-group-item">Cultivation Method: Grafting and air layering.</li>
+            <li class="list-group-item">Soil Requirement: Deep, well-drained loamy soil.</li>
+            <li class="list-group-item">Harvesting Technique: Harvest when fruits become fully red.</li>
+        </ul>
+    </div>
+</div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Crop Details Section -->
+
+<section class="crop-details">
+    <div class="container">
+
+        <h1>Crop Details</h1>
+
+        <div class="row">
+
+         <!--GRAINS-->
+            <div class="col-md-3">
+                <div class="crop-box">
+                    <h4> 🌽 Grains</h4>
+                      <p>Rice, Wheat, Maize</p>
+                </div>
+            </div>
+
+        <!--FRUITS-->
+           <div class="col-md-3">
+                <div class="crop-box">
+                    <h4>🍎 Fruits</h4>
+                    <p>Mango, Banana, Apple</p>
+                </div>
+            </div>
+         <!-- VEGETABLES -->
+            <div class="col-md-3">
+                <div class="crop-box">
+                    <h4>🥕 Vegetables</h4>
+                    <p>Tomato, Carrot, Potato</p>
+                </div>
+            </div>
+        
+         
+            <div class="col-md-3">
+                <div class="crop-box">
+                    <h4>🥬 Chili</h4>
+                    <p>Jalapeño, Carolina Reaper</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Crop Information Section -->
+
+<section class="crop-info">
+    <div class="container">
+
+        <h1>Crop Information</h1>
+
+        <div class="row g-4">
+
+            <!-- Rice -->
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="https://i.pinimg.com/1200x/55/65/8a/55658afe397ab3c50582ad6e745841ed.jpg" class="card-img-top" alt="Rice">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Rice</h5>
+                        <p>Learn about rice and its importance in daily food consumption.</p>
+
+                        <b>Nutritional Values</b>
+                    </div>
+
+                    <ul class="list-group">
+                        <li class="list-group-item">Rich in Complex Carbohydrates</li>
+                        <li class="list-group-item">Good Source of B Vitamins</li>
+                        <li class="list-group-item">Provides Essential Minerals and Energy</li>
+                    </ul>
+
+                    <div class="card-body">
+                        <b>Potential Uses</b>
+                        <p>Used for staple food consumption, rice flour production, bakery products, animal feed and processed food products.</p>
+                        <a href="#" class="btn btn-warning">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tomato -->
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="https://i.pinimg.com/1200x/e8/6d/10/e86d10e61c0a316e9abbdc29f1eea1a6.jpg" class="card-img-top" alt="Tomato">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Tomato</h5>
+                        <p>Learn about tomato cultivation and its uses in different food products.</p>
+
+                        <b>Nutritional Values</b>
+                    </div>
+
+                    <ul class="list-group">
+                        <li class="list-group-item">Rich in Lycopene</li>
+                        <li class="list-group-item">High Vitamin C Content</li>
+                        <li class="list-group-item">Low-Calorie Food</li>
+                    </ul>
+
+                    <div class="card-body">
+                        <b>Potential Uses</b>
+                        <p>Used in sauces, soups, salads, ketchup and processed food industries.</p>
+                        <a href="#" class="btn btn-warning">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mango -->
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="https://i.pinimg.com/1200x/a3/60/ab/a360abeba5bcb9f75b9d11834c237b3d.jpg" class="card-img-top" alt="Mango">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Mango</h5>
+                        <p>Learn about mango cultivation and its importance as a popular fruit.</p>
+
+                        <b>Nutritional Values</b>
+                    </div>
+
+                    <ul class="list-group">
+                        <li class="list-group-item">Rich in Vitamin A and C</li>
+                        <li class="list-group-item">High Antioxidant Content</li>
+                        <li class="list-group-item">Good Source of Fiber</li>
+                    </ul>
+
+                    <div class="card-body">
+                        <b>Potential Uses</b>
+                        <p>Used for fresh consumption, juice production, desserts, pickles and processed food products.</p>
+                        <a href="#" class="btn btn-warning">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tea -->
+            <div class="col-md-3">
+                <div class="card h-100">
+                    <img src="https://i.pinimg.com/736x/d9/f2/2c/d9f22ca2536e9df00612b2c22c3f5cfb.jpg" class="card-img-top" alt="Tea">
+
+                    <div class="card-body">
+                        <h5 class="card-title">Tea</h5>
+                        <p>Learn about tea cultivation and its importance in beverage production.</p>
+
+                        <b>Nutritional Values</b>
+                    </div>
+
+                    <ul class="list-group">
+                        <li class="list-group-item">Contains Natural Antioxidants</li>
+                        <li class="list-group-item">Low Caffeine Content</li>
+                        <li class="list-group-item">Supports Hydration</li>
+                    </ul>
+
+                    <div class="card-body">
+                        <b>Potential Uses</b>
+                        <p>Used for beverage production, herbal blends, export business and medicinal purposes.</p>
+                        <a href="#" class="btn btn-warning">Learn More</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer-section">
+    <div class="container">
+
+        <div class="footer-content">
+            <h3>Agricultural Information Hub</h3>
+            <p>
+                Providing useful information about farming, crop production
+                and pest control to support better agriculture.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h5>Quick Links</h5>
+            <a href="#">Home</a>
+            <a href="#">Farming Guides</a>
+            <a href="#">Crop Details</a>
+            <a href="#">Pest Controls</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h5>Contact Us</h5>
+            <p>Email: info@agrihub.com</p>
+            <p>Location: Bangladesh</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Agricultural Information Hub. All Rights Reserved.</p>
+    </div>
+</footer>
