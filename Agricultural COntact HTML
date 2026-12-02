@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOFTWARE Development</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.2/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--=================Heading-Section=================-->
+   <section class="top-header-section">
+    <div class="container">
+        <div class="heading">
+            <h4>Agricultural Information Hub</h4>
+        </div>
+
+        <div class="menu">
+            <a href="agricultureHOME.html">Home</a>
+            <a href="farmingguides.html">Farming Guides</a>
+            <a href="cropdetails.html">Crop Details</a>
+            <a href="pestcontrol.html">Pest Controls</a>
+            <a href="agriculturecontact.html">Contact</a>
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT AGRICULTURAL EXPERTS -->
+<section class="contact-section">
+    <div class="container">
+
+        <h1>Contact Agricultural Experts</h1>
+
+        <p class="contact-intro">
+            Need help with farming, crop production or pest control?
+            Contact our agricultural experts for guidance and support.
+        </p>
+
+        <div class="row">
+
+            <!-- Contact Form -->
+            <div class="col-md-7">
+                <div class="contact-form">
+
+                    <h3>Send Us a Message</h3>
+
+                    <form>
+
+                        <label>Your Name</label>
+                        <input type="text" class="form-control"
+                        placeholder="Enter your name">
+
+                        <label>Email Address</label>
+                        <input type="email" class="form-control"
+                        placeholder="Enter your email">
+
+                        <label>Phone Number</label>
+                        <input type="text" class="form-control"
+                        placeholder="Enter your phone number">
+
+                        <label>Farming Topic</label>
+                        <select class="form-control">
+                            <option>Select a topic</option>
+                            <option>Crop Production</option>
+                            <option>Soil Management</option>
+                            <option>Pest Control</option>
+                            <option>Farming Methods</option>
+                            <option>Other</option>
+                        </select>
+
+                        <label>Your Message</label>
+                        <textarea class="form-control" rows="5"
+                        placeholder="Write your message here"></textarea>
+
+                        <button type="submit" class="btn btn-success">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="col-md-5">
+                <div class="contact-info">
+
+                    <h3>Get in Touch</h3>
+
+                    <p>
+                        <b>Address:</b><br>
+                        Dhaka, Bangladesh
+                    </p>
+
+                    <p>
+                        <b>Email:</b><br>
+                        experts@agrihub.com
+                    </p>
+
+                    <p>
+                        <b>Phone:</b><br>
+                        +880 16767676767
+                    </p>
+
+                    <p>
+                        <b>Working Hours:</b><br>
+                        Sunday - Thursday<br>
+                        9:00 AM - 5:00 PM
+                    </p>
+
+                    <h4>How We Can Help</h4>
+
+                    <ul>
+                        <li>Crop cultivation advice</li>
+                        <li>Soil and fertilizer guidance</li>
+                        <li>Pest and disease management</li>
+                        <li>Modern farming techniques</li>
+                    </ul>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer-section">
+    <div class="container">
+
+        <div class="footer-content">
+            <h3>Agricultural Information Hub</h3>
+            <p>
+                Providing useful information about farming, crop production
+                and pest control to support better agriculture.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h5>Quick Links</h5>
+            <a href="#">Home</a>
+            <a href="#">Farming Guides</a>
+            <a href="#">Crop Details</a>
+            <a href="#">Pest Controls</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h5>Contact Us</h5>
+            <p>Email: info@agrihub.com</p>
+            <p>Location: Bangladesh</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Agricultural Information Hub. All Rights Reserved.</p>
+    </div>
+</footer>
