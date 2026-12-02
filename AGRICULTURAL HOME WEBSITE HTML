@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOFTWARE Development</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.2/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--=================Heading-Section=================-->
+   <section class="top-header-section">
+    <div class="container">
+        <div class="heading">
+            <h4>Agricultural Information Hub</h4>
+        </div>
+
+        <div class="menu">
+            <a href="agricultureHOME.html">Home</a>
+            <a href="farmingguides.html">Farming Guides</a>
+            <a href="cropdetails.html">Crop Details</a>
+            <a href="pestcontrol.html">Pest Controls</a>
+            <a href="agriculturecontact.html">Contact</a>
+        </div>
+    </div>
+</section>
+<!--CONTENT-SECTION-->
+<section class="content-section">
+    <div class="container">
+
+        <div class="introduction">
+            <h1>Introduction to the Agricultural Information Hub</h1>
+            <p>
+                Agriculture plays an important role in our daily lives. It provides
+                us with food, raw materials and employment opportunities.
+                The Agricultural Information Hub is a platform where farmers
+                and visitors can learn about modern farming methods, crop
+                production, soil management and agricultural technology.
+                Our goal is to make useful farming information easy to access.
+            </p>
+        </div>
+
+        <div class="purpose">
+            <h2>Our Purpose</h2>
+            <p>
+                Our purpose is to help farmers improve their farming practices
+                by providing useful information and practical guidance.
+                We share knowledge about different crops, pest control,
+                irrigation and soil care. We also aim to encourage sustainable
+                agriculture and help farmers make better decisions for
+                healthier crops and better production.
+            </p>
+        </div>
+
+       
+        </div>
+<!--Featured-Agriculture--> 
+<section class="services-section">
+    <div class="container">
+
+        <h1>Featured Agricultural Services</h1>
+      <div class="row">
+
+    <div class="col-md-4">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/06/e7/65/06e765a03d33b72411eee6c18564e224.jpg" class="card-img-top" alt="Farming">
+            <div class="card-body">
+                <h5 class="card-title">Farming Guides</h5>
+                <p class="card-text">
+                    Learn about modern farming techniques, soil preparation,
+                    irrigation and ways to improve crop production.
+                </p>
+                <a href="#" class="btn btn-success">Read More</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card">
+            <img src="https://i.pinimg.com/1200x/1e/f8/59/1ef859d60bacae700be35ca6e4ea9088.jpg" class="card-img-top" alt="Crops">
+            <div class="card-body">
+                <h5 class="card-title">Crop Details</h5>
+                <p class="card-text">
+                    Explore different types of crops, their growing seasons,
+                    planting methods and harvesting information.
+                </p>
+                <a href="#" class="btn btn-danger">Read More</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/e9/e2/81/e9e281fd104d294bfca426779ccf6588.jpg" class="card-img-top" alt="Pest Control">
+            <div class="card-body">
+                <h5 class="card-title">Pest Controls</h5>
+                <p class="card-text">
+                    Discover common crop pests, plant diseases and effective
+                    ways to protect crops from damage.
+                </p>
+                <a href="#" class="btn btn-warning">Read More</a>
+            </div>
+        </div>
+    </div>
+
+</div>
+</div>
+        
+
+</section>
+
+<!-- Footer -->
+<footer class="footer-section">
+    <div class="container">
+
+        <div class="footer-content">
+            <h3>Agricultural Information Hub</h3>
+            <p>
+                Providing useful information about farming, crop production
+                and pest control to support better agriculture.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h5>Quick Links</h5>
+            <a href="#">Home</a>
+            <a href="#">Farming Guides</a>
+            <a href="#">Crop Details</a>
+            <a href="#">Pest Controls</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h5>Contact Us</h5>
+            <p>Email: info@agrihub.com</p>
+            <p>Location: Bangladesh</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Agricultural Information Hub. All Rights Reserved.</p>
+    </div>
+</footer>
